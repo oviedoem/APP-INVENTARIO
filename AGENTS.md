@@ -1,4 +1,14 @@
 # AGENTS.md — APP-INVENTARIO · El Manzano
+
+## REGLA PARA CODEX (orden del dueño, 22-12-2026) — leer antes de actuar
+
+1. Actualizar **solo con el botón del Centro de Control** (`http://localhost:4173/`), un proyecto a la vez y esperando el final de cada log. Nunca ejecutar el `.bat` directo. Orden: SQL, Ferretería, Bot, Bodegas, Stock Local, Las Cabras, ABCD, Litueche, App Inventario, Cuadernos. El 22-12 los diez terminaron `ok` así.
+2. Seguir las reglas de `CLAUDE.md` y `AGENTS.md` de cada proyecto; mejorar encima de lo que funciona, sin reescribirlo.
+3. **No modificar ninguna conexión** sin orden expresa: remotos y `.git/config` (incluido `credential.https://github.com/oviedoem.username=oviedoem`), `E:\config`, sesiones de `gh` o Firebase, credenciales, `.ini`, VPN, URL de servicios ni las líneas de conexión de los `.bat`.
+4. Si una corrida falla: detenerse, leer el log completo, informar y no "arreglar" conexiones por cuenta propia.
+5. Domingos y feriados de Chile no hay ventas. El SQL Server se recarga cada madrugada: si sus ventas llevan más de 1 día hábil de atraso, revisar `msdb.dbo.restorehistory` (solo lectura) y avisar al dueño.
+6. Antes de Cuadernos, Google Drive de escritorio debe estar abierto.
+
 # Instrucciones para Claude (y cualquier agente de IA) al trabajar en este proyecto
 
 ---
